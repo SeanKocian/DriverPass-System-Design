@@ -1,0 +1,9 @@
+This project focused on designing a system for DriverPass, a company that provides driver training services for students preparing for their driving tests. The client wanted a system that would allow customers to register for driving packages, schedule lessons with instructors, take online practice tests, and track their progress. The system also needed to allow employees to manage reservations, update customer information, and monitor lesson schedules.
+
+One area where I believe I performed well was interpreting the client’s requirements and translating them into system diagrams. The use case diagrams, activity diagrams, sequence diagrams, and class diagrams helped demonstrate how different parts of the system interact. These diagrams allowed the system design to clearly show how customers, instructors, and administrators would use the DriverPass system.
+
+If I were to revise one part of my work, I would spend more time refining the class diagram and relationships between system components. While the design represents the system structure well, further refinement could improve the clarity of how certain objects interact within the system.
+
+Understanding the user’s needs was one of the most important aspects of the design process. By analyzing the interview transcript and requirements, I was able to identify the key system functions that customers and employees would rely on. Designing a system that reflects the user’s needs is essential because it ensures the system will be practical, efficient, and easy to use.
+
+When approaching software design, I focus on understanding the problem first before thinking about the technical solution. Breaking the system into smaller components and modeling the workflow through diagrams helps visualize how the system will operate. In the future, I plan to continue using structured techniques such as UML diagrams and requirement analysis to design systems that are organized, scalable, and user-focused.
